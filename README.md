@@ -13,3 +13,5 @@ Topics
 - Git and GitHub Advance
 - Docker Fundamentals
 - Docker Advance
+- Phase 1 MCQ exam
+- Mini Project
