@@ -15,3 +15,5 @@ Topics
 - Docker Advance
 - Phase 1 MCQ exam
 - Mini Project
+- GitHub Actions
+- Jenkins
