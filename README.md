@@ -21,6 +21,9 @@ Topics
 - AWS
 - Terraform
 - Ansible
+<<<<<<< HEAD
 - Obserbality
 - Mock Interview
 - Real time projects
+=======
+>>>>>>> 180995b71a7e32e745c169e6a8996c6db0a9fa22
