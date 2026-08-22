@@ -21,4 +21,3 @@ Topics
 - AWS
 - Terraform
 - Ansible
-- Observability
