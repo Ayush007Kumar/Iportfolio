@@ -25,3 +25,7 @@ Topics
 - Mock Interview for DevOps Interview
 - Job Prep
 - TBD: heckathon
+- TBD: Linkdin optimization
+- Enterprise Level devops project with ai
+- TBD playing games
+- Switch job
