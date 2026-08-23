@@ -17,7 +17,3 @@ Topics
 - Mini Project
 - GitHub Actions
 - Jenkins
-- Kubernetes
-- AWS
-- Terraform
-- Ansible
