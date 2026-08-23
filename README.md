@@ -21,3 +21,5 @@ Topics
 - AWS
 - Terraform
 - Ansible
+- Obserbality
+- Mock Interview
