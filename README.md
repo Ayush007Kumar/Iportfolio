@@ -24,5 +24,4 @@ Topics
 - Obserbality
 - Mock Interview for DevOps Interview
 - Job Prep
-
-- [TBD]: heckathon
+- TBD: heckathon
