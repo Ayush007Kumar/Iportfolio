@@ -22,7 +22,11 @@ Topics
 - Terraform
 - Ansible
 - Obserbality
+<<<<<<< HEAD
 - Mock Interview for DevOps Interview
 - Job Prep
 
 - [TBD]: heckathon
+=======
+- Mock Interview
+>>>>>>> 5754ce4f265efa0d9da85e149069fcfca2e72ee1
