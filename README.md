@@ -14,6 +14,15 @@ Topics
 - Docker Fundamentals
 - Docker Advance
 - Phase 1 MCQ exam
+- Phase 1 Practical exam
 - Mini Project
 - GitHub Actions
 - Jenkins
+- Kubernetes
+- Terraform
+- Ansible
+- Obserbality
+- Mock Interview for DevOps Interview
+- Job Prep
+
+- [TBD]: heckathon
